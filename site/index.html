@@ -78,12 +78,13 @@ img{display:block;max-width:100%}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 16px;border:1px solid var(--line);border-radius:999px;background:rgba(232,196,106,.06);color:var(--gold);font-size:13.5px;font-weight:700}
 .eyebrow i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:ping 2s infinite}
 @keyframes ping{70%{box-shadow:0 0 0 10px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
-.hero h1{margin-top:22px;font-weight:900;line-height:1.12;font-size:clamp(42px,6.6vw,84px);letter-spacing:-.5px}
+.hero h1{margin-top:22px;font-weight:900;line-height:1.15;font-size:clamp(40px,5.4vw,74px);letter-spacing:-.5px}
+.hero h1 .shine{white-space:nowrap;padding-bottom:.08em}
 .hero h1 .pre{display:block;font-size:.42em;font-weight:700;color:var(--mute);letter-spacing:0;margin-bottom:6px}
 .shine{background:linear-gradient(100deg,var(--gold2) 0%,var(--gold) 25%,var(--gold3) 45%,var(--gold) 60%,var(--gold2) 100%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
 @keyframes shine{to{background-position:-220% center}}
 .role{margin-top:14px;font-size:clamp(18px,2.2vw,24px);font-weight:700;color:var(--ink);min-height:1.8em}
-.role .rot{color:var(--gold);display:inline-block;border-inline-start:2px solid var(--gold);padding-inline-start:6px;animation:caret 1s steps(1) infinite}
+.role .rot{color:var(--gold);display:inline-block;border-inline-end:2px solid var(--gold);padding-inline-end:4px;animation:caret 1s steps(1) infinite}
 @keyframes caret{50%{border-color:transparent}}
 .bio{margin-top:18px;max-width:600px;color:var(--mute);font-size:17px}
 .cta{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
@@ -125,7 +126,7 @@ img{display:block;max-width:100%}
 
 /* ---------- Sections ---------- */
 section{padding:110px 0}
-.head{text-align:center;max-width:720px;margin:0 auto 56px}
+.head{text-align:center;max-width:860px;margin:0 auto 56px}
 .kicker{display:inline-block;color:var(--gold);font-weight:800;font-size:14px;letter-spacing:1px;margin-bottom:10px}
 .kicker::before,.kicker::after{content:"";display:inline-block;width:26px;height:1px;background:var(--gold);vertical-align:middle;margin-inline:10px;opacity:.6}
 .head h2{font-size:clamp(30px,4.2vw,50px);font-weight:900;line-height:1.25}
@@ -162,7 +163,7 @@ section{padding:110px 0}
 .bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#12141d;border-bottom:1px solid rgba(255,255,255,.06);direction:ltr}
 .bar i{width:9px;height:9px;border-radius:50%;background:#ff5f57}.bar i:nth-child(2){background:#febc2e}.bar i:nth-child(3){background:#28c840}
 .bar em{flex:1;text-align:center;font-style:normal;font-size:11.5px;color:var(--dim);font-weight:700;background:rgba(255,255,255,.04);border-radius:6px;padding:2px 10px;margin-inline:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.shot img{width:100%;aspect-ratio:16/8.4;object-fit:cover;object-position:top}
+.shot img{width:100%;height:auto;aspect-ratio:16/8.4;object-fit:cover;object-position:top}
 .app.wide .app-in{flex-direction:row;align-items:stretch}
 .app.wide .app-body{flex:1;padding:40px 40px 40px;justify-content:center}
 .app.wide .app-body p{font-size:17px;max-width:520px}
@@ -248,6 +249,7 @@ footer{border-top:1px solid rgba(255,255,255,.07);padding:48px 0 34px;margin-top
   .nav .btn{padding:10px 12px}
   .hero{padding:104px 0 40px;min-height:auto}
   .hero h1{font-size:clamp(38px,11vw,52px)}
+  .hero h1 .shine{white-space:normal}
   .bio{font-size:16px}
   .stats{grid-template-columns:repeat(2,1fr)}
   .apps{grid-template-columns:1fr;gap:18px}
@@ -308,7 +310,7 @@ footer{border-top:1px solid rgba(255,255,255,.07);padding:48px 0 34px;margin-top
       <div class="hero-txt">
         <span class="eyebrow rv"><i></i> مصمم ومطور أنظمة إدارة الأعمال</span>
         <h1 class="rv d1"><span class="pre">المهندس</span><span class="shine">أسامه حسن بدري</span></h1>
-        <div class="role rv d2">أنظمة احترافية لـ <span class="rot" id="rot">المحلات والفروع</span></div>
+        <div class="role rv d2">أنظمة احترافية لـ<span class="rot" id="rot">المحلات والفروع</span></div>
         <p class="bio rv d2">من الخارجة بالوادي الجديد، أصمّم وأطوّر أنظمة إدارة أعمال عربية متكاملة تعمل على الويب والكمبيوتر والموبايل. كل نظام مبني على احتياج حقيقي للسوق المصري: واجهة عربية بالكامل، يكمل شغله من غير إنترنت، وتحديثاته بتوصل لوحدها.</p>
         <div class="cta rv d3">
           <a class="btn btn-gold" href="#apps">استكشف البرامج <svg style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></a>
