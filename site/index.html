@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>م/ أسامه حسن بدري | مصمم ومطور أنظمة إدارة الأعمال</title>
+<meta name="description" content="م/ أسامه حسن بدري، مصمم ومطور أنظمة إدارة أعمال عربية متكاملة تعمل على الويب والكمبيوتر والموبايل: SmartHub ERP وSmart GYM وSmart Studio ومركز أهلاً POS وSmart Academy.">
+<meta name="theme-color" content="#07080d">
+<meta name="author" content="م/ أسامه حسن بدري">
+<link rel="canonical" href="https://osama-badry.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://osama-badry.com/">
+<meta property="og:title" content="م/ أسامه حسن بدري | أنظمة إدارة أعمال عربية متكاملة">
+<meta property="og:description" content="كاشير ومخازن، صالات رياضية، ستوديوهات تصوير، محلات موبايلات وخدمات كاش، وأكاديميات كرة القدم. على الويب وويندوز وأندرويد.">
+<meta property="og:image" content="https://osama-badry.com/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"أسامه حسن بدري","alternateName":"Eng. Osama Hassan Badry","jobTitle":"مصمم ومطور أنظمة إدارة الأعمال","url":"https://osama-badry.com/","telephone":"+201145060007","email":"support@osama-badry.com","address":{"@type":"PostalAddress","addressLocality":"الخارجة","addressRegion":"الوادي الجديد","addressCountry":"EG"}}
+</script>
+<style>
+@font-face{font-family:"Cairo";font-style:normal;font-weight:200 1000;font-display:swap;src:url(fonts/cairo-arabic.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Cairo";font-style:normal;font-weight:200 1000;font-display:swap;src:url(fonts/cairo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{
+  --bg:#07080d; --bg2:#0c0e16; --ink:#f4efe4; --mute:#a7a3b3; --dim:#6f6c7c;
+  --gold:#e8c46a; --gold2:#b8892f; --gold3:#fff1c4;
+  --line:rgba(232,196,106,.16); --glass:rgba(255,255,255,.035); --glass2:rgba(255,255,255,.06);
+  --r:22px; --max:1200px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Cairo",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+::selection{background:var(--gold);color:#1a1205}
+.wrap{width:min(var(--max),100% - 40px);margin-inline:auto}
+
+/* ---------- Background ---------- */
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bg .blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;will-change:transform}
+.bg .b1{width:620px;height:620px;background:radial-gradient(circle,#8b1d3a 0%,transparent 70%);top:-180px;right:-140px;animation:drift1 22s ease-in-out infinite}
+.bg .b2{width:560px;height:560px;background:radial-gradient(circle,#b8892f 0%,transparent 70%);top:30%;left:-220px;opacity:.32;animation:drift2 26s ease-in-out infinite}
+.bg .b3{width:520px;height:520px;background:radial-gradient(circle,#123b5c 0%,transparent 70%);bottom:-200px;right:20%;opacity:.5;animation:drift3 30s ease-in-out infinite}
+.bg .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%)}
+.bg .noise{position:absolute;inset:-50%;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+@keyframes drift1{50%{transform:translate(-120px,140px) scale(1.15)}}
+@keyframes drift2{50%{transform:translate(160px,-90px) scale(.9)}}
+@keyframes drift3{50%{transform:translate(-140px,-120px) scale(1.1)}}
+.spot{position:fixed;width:600px;height:600px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,rgba(232,196,106,.08),transparent 60%);transform:translate(-50%,-50%);left:var(--mx,50%);top:var(--my,30%);transition:opacity .4s}
+
+/* ---------- Nav ---------- */
+.nav{position:fixed;inset-inline:0;top:14px;z-index:50;display:flex;justify-content:center;padding-inline:14px}
+.nav-in{width:min(var(--max),100%);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 12px 10px 18px;border:1px solid var(--line);border-radius:999px;background:rgba(9,10,16,.55);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);transition:background .3s,box-shadow .3s}
+.nav.scrolled .nav-in{background:rgba(9,10,16,.85);box-shadow:0 10px 40px rgba(0,0,0,.45)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800}
+.brand svg{width:40px;height:40px;flex:none}
+.brand b{display:block;font-size:15px;line-height:1.2}
+.brand small{display:block;font-size:11px;color:var(--mute);font-weight:600;letter-spacing:.3px}
+.links{display:flex;gap:4px}
+.links a{padding:8px 16px;border-radius:999px;font-size:14px;font-weight:700;color:var(--mute);transition:color .2s,background .2s}
+.links a:hover{color:var(--ink);background:var(--glass2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;font-weight:800;font-size:15px;padding:13px 24px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;white-space:nowrap;cursor:pointer;border:0;font-family:inherit}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-gold{color:#1d1406;background:linear-gradient(135deg,var(--gold3),var(--gold) 45%,var(--gold2));box-shadow:0 8px 30px rgba(232,196,106,.28),inset 0 1px 0 rgba(255,255,255,.6)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(232,196,106,.4),inset 0 1px 0 rgba(255,255,255,.6)}
+.btn-ghost{color:var(--ink);background:var(--glass);border:1px solid rgba(255,255,255,.12)}
+.btn-ghost:hover{background:var(--glass2);transform:translateY(-2px)}
+.btn-sm{padding:10px 18px;font-size:14px}
+
+/* ---------- Hero ---------- */
+.hero{min-height:100svh;display:grid;align-items:center;padding:130px 0 70px}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 16px;border:1px solid var(--line);border-radius:999px;background:rgba(232,196,106,.06);color:var(--gold);font-size:13.5px;font-weight:700}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+.hero h1{margin-top:22px;font-weight:900;line-height:1.12;font-size:clamp(42px,6.6vw,84px);letter-spacing:-.5px}
+.hero h1 .pre{display:block;font-size:.42em;font-weight:700;color:var(--mute);letter-spacing:0;margin-bottom:6px}
+.shine{background:linear-gradient(100deg,var(--gold2) 0%,var(--gold) 25%,var(--gold3) 45%,var(--gold) 60%,var(--gold2) 100%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-220% center}}
+.role{margin-top:14px;font-size:clamp(18px,2.2vw,24px);font-weight:700;color:var(--ink);min-height:1.8em}
+.role .rot{color:var(--gold);display:inline-block;border-inline-start:2px solid var(--gold);padding-inline-start:6px;animation:caret 1s steps(1) infinite}
+@keyframes caret{50%{border-color:transparent}}
+.bio{margin-top:18px;max-width:600px;color:var(--mute);font-size:17px}
+.cta{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
+.stats{margin-top:42px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:640px}
+.stat{padding:14px 14px 12px;border:1px solid rgba(255,255,255,.08);border-radius:16px;background:var(--glass)}
+.stat b{display:block;font-size:26px;font-weight:900;line-height:1.1;color:var(--gold3)}
+.stat span{font-size:12.5px;color:var(--mute);font-weight:600}
+
+/* orbit */
+.orbit{position:relative;aspect-ratio:1;width:min(520px,100%);margin-inline:auto}
+.ring{position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(232,196,106,.22)}
+.ring.r2{inset:16%;border-style:solid;border-color:rgba(255,255,255,.06)}
+.ring.r3{inset:32%;border-color:rgba(232,196,106,.12)}
+.core{position:absolute;inset:36%;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#2a2216,#0b0b10 70%);border:1px solid rgba(232,196,106,.35);box-shadow:0 0 80px rgba(232,196,106,.25),inset 0 0 40px rgba(232,196,106,.12)}
+.core svg{width:62%;height:62%}
+.core::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:1px solid rgba(232,196,106,.25);animation:pulse 3.2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.9);opacity:1}100%{transform:scale(1.35);opacity:0}}
+.spin{position:absolute;inset:0;animation:spin 48s linear infinite}
+.sat{position:absolute;width:19%;aspect-ratio:1;left:calc(50% + var(--x) - 9.5%);top:calc(50% + var(--y) - 9.5%);animation:spin 48s linear infinite reverse}
+.sat a{display:block;width:100%;height:100%;border-radius:24%;overflow:hidden;border:1px solid rgba(255,255,255,.14);box-shadow:0 14px 40px rgba(0,0,0,.55),0 0 0 6px rgba(255,255,255,.02);transition:transform .35s var(--ease),box-shadow .35s}
+.sat a:hover{transform:scale(1.12);box-shadow:0 18px 50px rgba(0,0,0,.6),0 0 30px var(--c)}
+.sat img{width:100%;height:100%;object-fit:cover;background:#fff}
+.sat .tip{position:absolute;top:104%;left:50%;transform:translateX(-50%);font-size:12px;font-weight:800;white-space:nowrap;color:var(--ink);background:rgba(10,10,16,.8);padding:2px 10px;border-radius:99px;border:1px solid rgba(255,255,255,.1);opacity:0;transition:opacity .25s}
+.sat:hover .tip{opacity:1}
+@keyframes spin{to{transform:rotate(360deg)}}
+.orbit:hover .spin,.orbit:hover .sat{animation-play-state:paused}
+
+.scroll-hint{display:flex;justify-content:center;margin-top:30px}
+.scroll-hint span{width:26px;height:42px;border:2px solid rgba(255,255,255,.2);border-radius:20px;position:relative}
+.scroll-hint span::after{content:"";position:absolute;top:8px;left:50%;width:4px;height:8px;margin-left:-2px;border-radius:4px;background:var(--gold);animation:wheel 1.8s infinite}
+@keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+
+/* ---------- Marquee ---------- */
+.marquee{border-block:1px solid rgba(255,255,255,.07);background:rgba(255,255,255,.015);overflow:hidden;padding:18px 0;direction:ltr}
+.track{display:flex;width:max-content;animation:mq 38s linear infinite}
+.track span{display:flex;align-items:center;gap:18px;padding-inline:18px;font-size:18px;font-weight:800;color:rgba(244,239,228,.55);white-space:nowrap;direction:rtl}
+.track span::after{content:"✦";color:var(--gold);font-size:14px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- Sections ---------- */
+section{padding:110px 0}
+.head{text-align:center;max-width:720px;margin:0 auto 56px}
+.kicker{display:inline-block;color:var(--gold);font-weight:800;font-size:14px;letter-spacing:1px;margin-bottom:10px}
+.kicker::before,.kicker::after{content:"";display:inline-block;width:26px;height:1px;background:var(--gold);vertical-align:middle;margin-inline:10px;opacity:.6}
+.head h2{font-size:clamp(30px,4.2vw,50px);font-weight:900;line-height:1.25}
+.head p{margin-top:14px;color:var(--mute);font-size:17px}
+
+/* ---------- Apps ---------- */
+.apps{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+.app{--c:#e8c46a;grid-column:span 3;position:relative;display:flex;flex-direction:column;border-radius:28px;padding:1px;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 70%,transparent),rgba(255,255,255,.06) 35%,rgba(255,255,255,.04) 70%,color-mix(in srgb,var(--c) 40%,transparent));transition:transform .5s var(--ease),box-shadow .5s;transform-style:preserve-3d;isolation:isolate}
+.app.wide{grid-column:span 6}
+.app.third{grid-column:span 2}
+.app-in{position:relative;height:100%;border-radius:27px;background:linear-gradient(180deg,#0f111a,#0a0b12);overflow:hidden;display:flex;flex-direction:column}
+.app-in::before{content:"";position:absolute;inset:0;background:radial-gradient(600px circle at var(--px,80%) var(--py,0%),color-mix(in srgb,var(--c) 22%,transparent),transparent 45%);opacity:.9;transition:opacity .4s;pointer-events:none;z-index:0}
+.app:hover{transform:translateY(-6px);box-shadow:0 30px 80px -20px color-mix(in srgb,var(--c) 45%,transparent)}
+.app-body{position:relative;z-index:1;padding:28px 28px 0;display:flex;flex-direction:column;gap:14px}
+.app-top{display:flex;align-items:center;gap:16px}
+.app-ic{width:68px;height:68px;border-radius:18px;overflow:hidden;flex:none;border:1px solid rgba(255,255,255,.14);box-shadow:0 10px 30px rgba(0,0,0,.5),0 0 24px color-mix(in srgb,var(--c) 35%,transparent);background:#fff}
+.app-ic img{width:100%;height:100%;object-fit:cover}
+.app-nm h3{font-size:23px;font-weight:900;line-height:1.25}
+.app-nm span{font-size:13.5px;color:var(--mute);font-weight:700}
+.app-tag{margin-inline-start:auto;align-self:flex-start;font-size:12px;font-weight:800;color:var(--c);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);background:color-mix(in srgb,var(--c) 10%,transparent);padding:4px 12px;border-radius:99px;white-space:nowrap}
+.app p{color:#c8c4d2;font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13px;font-weight:700;padding:5px 12px;border-radius:99px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);color:#ddd8e6}
+.app-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.plat{display:flex;gap:8px}
+.plat i{display:inline-flex;align-items:center;gap:6px;font-style:normal;font-size:12px;font-weight:700;color:var(--mute);padding:4px 10px;border-radius:10px;background:rgba(255,255,255,.04)}
+.plat svg{width:14px;height:14px}
+.open{display:inline-flex;align-items:center;gap:8px;font-weight:900;font-size:15px;color:var(--c);transition:gap .3s var(--ease)}
+.open svg{width:18px;height:18px;transform:scaleX(-1)}
+.app:hover .open{gap:14px}
+.shot{position:relative;z-index:1;margin:24px 28px 0;border-radius:16px 16px 0 0;overflow:hidden;border:1px solid rgba(255,255,255,.1);border-bottom:0;background:#0b0c12;box-shadow:0 -10px 50px rgba(0,0,0,.4);transform:translateY(10px);transition:transform .6s var(--ease);margin-top:auto}
+.app-body + .shot{margin-top:24px}
+.app:hover .shot{transform:translateY(0)}
+.bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#12141d;border-bottom:1px solid rgba(255,255,255,.06);direction:ltr}
+.bar i{width:9px;height:9px;border-radius:50%;background:#ff5f57}.bar i:nth-child(2){background:#febc2e}.bar i:nth-child(3){background:#28c840}
+.bar em{flex:1;text-align:center;font-style:normal;font-size:11.5px;color:var(--dim);font-weight:700;background:rgba(255,255,255,.04);border-radius:6px;padding:2px 10px;margin-inline:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.shot img{width:100%;aspect-ratio:16/8.4;object-fit:cover;object-position:top}
+.app.wide .app-in{flex-direction:row;align-items:stretch}
+.app.wide .app-body{flex:1;padding:40px 40px 40px;justify-content:center}
+.app.wide .app-body p{font-size:17px;max-width:520px}
+.app.wide .shot{flex:1.15;margin:40px 0 0 0;border-radius:16px 0 0 0;border-right:1px solid rgba(255,255,255,.1);border-bottom:0}
+.app.wide .shot img{aspect-ratio:auto;height:100%;min-height:340px}
+.app.wide .app-nm h3{font-size:30px}
+.app.wide .app-ic{width:84px;height:84px;border-radius:22px}
+.badge-star{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:#1d1406;background:linear-gradient(135deg,var(--gold3),var(--gold));padding:4px 12px;border-radius:99px;width:max-content}
+.cover{position:absolute;inset:0;z-index:2;border-radius:28px}
+
+/* ---------- Values ---------- */
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.val{position:relative;padding:28px;border-radius:22px;border:1px solid rgba(255,255,255,.08);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.015));overflow:hidden;transition:border-color .3s,transform .4s var(--ease)}
+.val:hover{border-color:var(--line);transform:translateY(-4px)}
+.val .ico{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(232,196,106,.22),rgba(232,196,106,.05));border:1px solid var(--line);color:var(--gold);margin-bottom:16px}
+.val .ico svg{width:26px;height:26px}
+.val h3{font-size:19px;font-weight:900}
+.val p{color:var(--mute);font-size:15px;margin-top:6px}
+.val .n{position:absolute;top:10px;left:18px;font-size:64px;font-weight:900;color:rgba(255,255,255,.03);line-height:1}
+
+/* ---------- Banner ---------- */
+.banner{position:relative;border-radius:32px;padding:64px 48px;overflow:hidden;text-align:center;border:1px solid var(--line);background:radial-gradient(800px 300px at 50% 0%,rgba(232,196,106,.18),transparent 70%),linear-gradient(180deg,#14110c,#0b0b10)}
+.banner h2{font-size:clamp(28px,4vw,46px);font-weight:900;line-height:1.3}
+.banner p{color:var(--mute);margin:14px auto 28px;max-width:620px;font-size:17px}
+.banner .cta{justify-content:center}
+.banner::before{content:"";position:absolute;inset:auto -20% -60% -20%;height:300px;background:radial-gradient(closest-side,rgba(139,29,58,.45),transparent);filter:blur(30px)}
+
+/* ---------- Contact ---------- */
+.contacts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ct{display:flex;flex-direction:column;gap:8px;padding:24px;border-radius:20px;border:1px solid rgba(255,255,255,.08);background:var(--glass);transition:transform .35s var(--ease),border-color .3s,background .3s}
+a.ct:hover{transform:translateY(-4px);border-color:var(--line);background:var(--glass2)}
+.ct .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(232,196,106,.1);color:var(--gold)}
+.ct .ico svg{width:22px;height:22px}
+.ct small{color:var(--mute);font-weight:700;font-size:13px}
+.ct b{font-size:16.5px;font-weight:800;direction:ltr;text-align:right;word-break:break-word}
+.ct b.ar{direction:rtl}
+.ct.wa .ico{background:rgba(37,211,102,.12);color:#25d366}
+
+/* ---------- Footer ---------- */
+footer{border-top:1px solid rgba(255,255,255,.07);padding:48px 0 34px;margin-top:40px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.35))}
+.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+.foot nav a{color:var(--mute);font-weight:700;font-size:14px;transition:color .2s}
+.foot nav a:hover{color:var(--gold)}
+.sig{margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.06);text-align:center;font-weight:800;font-size:14.5px;color:#d9d3c4}
+.sig a{color:var(--gold)}
+
+/* ---------- Reveal ---------- */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+/* floating wa */
+.fab{position:fixed;left:18px;bottom:18px;z-index:40;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;box-shadow:0 10px 30px rgba(37,211,102,.4);transition:transform .3s var(--ease)}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:28px;height:28px}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero{padding-top:120px}
+  .orbit{width:min(420px,88vw);order:-1}
+  .hero-txt{text-align:center}
+  .bio{margin-inline:auto}
+  .cta{justify-content:center}
+  .stats{margin-inline:auto}
+  .app,.app.third{grid-column:span 3}
+  .app.wide .app-in{flex-direction:column}
+  .app.wide .app-body{padding:30px 28px 0}
+  .app.wide .shot{margin:26px 28px 0;border-radius:16px 16px 0 0;border:1px solid rgba(255,255,255,.1);border-bottom:0}
+  .app.wide .shot img{min-height:0;height:auto;aspect-ratio:16/8.4}
+  .vals{grid-template-columns:repeat(2,1fr)}
+  .contacts{grid-template-columns:repeat(2,1fr)}
+  .links{display:none}
+}
+@media (max-width:680px){
+  .wrap{width:calc(100% - 28px)}
+  section{padding:80px 0}
+  .nav{top:10px}
+  .nav-in{padding:8px 8px 8px 14px}
+  .brand small{display:none}
+  .nav .btn span{display:none}
+  .nav .btn{padding:10px 12px}
+  .hero{padding:104px 0 40px;min-height:auto}
+  .hero h1{font-size:clamp(38px,11vw,52px)}
+  .bio{font-size:16px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .apps{grid-template-columns:1fr;gap:18px}
+  .app,.app.third,.app.wide{grid-column:auto}
+  .app-body,.app.wide .app-body{padding:22px 20px 0}
+  .shot,.app.wide .shot{margin:20px 20px 0}
+  .app-tag{display:none}
+  .app.wide .app-nm h3{font-size:25px}
+  .app.wide .app-ic{width:70px;height:70px}
+  .vals{grid-template-columns:1fr}
+  .contacts{grid-template-columns:1fr}
+  .banner{padding:44px 22px;border-radius:26px}
+  .cta .btn{flex:1 1 auto}
+  .head{margin-bottom:40px}
+  .fab{width:52px;height:52px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="grid"></div><div class="noise"></div></div>
+<div class="spot" aria-hidden="true"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c4"/><stop offset=".45" stop-color="#e8c46a"/><stop offset="1" stop-color="#a77a24"/></linearGradient>
+    <symbol id="mono" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="18" fill="#0d0c10" stroke="url(#gg)" stroke-width="2"/><rect x="7" y="7" width="50" height="50" rx="14" fill="none" stroke="url(#gg)" stroke-opacity=".35" stroke-width="1"/><text x="32" y="43" text-anchor="middle" font-family="Cairo,sans-serif" font-weight="900" font-size="30" fill="url(#gg)">أب</text></symbol>
+    <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-win" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></symbol>
+    <symbol id="i-and" viewBox="0 0 24 24"><path fill="currentColor" d="M7 9h10a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-1v2.5a1.5 1.5 0 0 1-3 0V18h-2v2.5a1.5 1.5 0 0 1-3 0V18H7a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1zm-3 0a1.5 1.5 0 0 1 1.5 1.5v5a1.5 1.5 0 0 1-3 0v-5A1.5 1.5 0 0 1 4 9zm16 0a1.5 1.5 0 0 1 1.5 1.5v5a1.5 1.5 0 0 1-3 0v-5A1.5 1.5 0 0 1 20 9zM8.6 3.2l.9 1.5A6 6 0 0 1 12 4.2c.9 0 1.7.2 2.5.5l.9-1.5a.4.4 0 0 1 .7.4l-.9 1.5A5.4 5.4 0 0 1 18 8H6a5.4 5.4 0 0 1 2.8-3.4l-.9-1.5a.4.4 0 0 1 .7-.4zM9.5 6a.6.6 0 1 0 0 1.2.6.6 0 0 0 0-1.2zm5 0a.6.6 0 1 0 0 1.2.6.6 0 0 0 0-1.2z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="الرئيسية">
+      <svg><use href="#mono"/></svg>
+      <span><b>م/ أسامه حسن بدري</b><small>Designer &amp; Developer</small></span>
+    </a>
+    <nav class="links" aria-label="أقسام الصفحة">
+      <a href="#apps">البرامج</a>
+      <a href="#why">ليه أنظمتي</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <a class="btn btn-gold btn-sm" href="https://wa.me/201145060007" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span>كلّمني واتساب</span></a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-txt">
+        <span class="eyebrow rv"><i></i> مصمم ومطور أنظمة إدارة الأعمال</span>
+        <h1 class="rv d1"><span class="pre">المهندس</span><span class="shine">أسامه حسن بدري</span></h1>
+        <div class="role rv d2">أنظمة احترافية لـ <span class="rot" id="rot">المحلات والفروع</span></div>
+        <p class="bio rv d2">من الخارجة بالوادي الجديد، أصمّم وأطوّر أنظمة إدارة أعمال عربية متكاملة تعمل على الويب والكمبيوتر والموبايل. كل نظام مبني على احتياج حقيقي للسوق المصري: واجهة عربية بالكامل، يكمل شغله من غير إنترنت، وتحديثاته بتوصل لوحدها.</p>
+        <div class="cta rv d3">
+          <a class="btn btn-gold" href="#apps">استكشف البرامج <svg style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="https://wa.me/201145060007" target="_blank" rel="noopener"><svg style="color:#25d366"><use href="#i-wa"/></svg> اطلب نظامك</a>
+        </div>
+        <div class="stats rv d4">
+          <div class="stat"><b data-count="5">0</b><span>أنظمة جاهزة</span></div>
+          <div class="stat"><b data-count="3">0</b><span>ويب • ويندوز • أندرويد</span></div>
+          <div class="stat"><b data-count="33" data-plus>0</b><span>نشاط تجاري مدعوم</span></div>
+          <div class="stat"><b>24/7</b><span>أونلاين وأوفلاين</span></div>
+        </div>
+      </div>
+
+      <div class="orbit rv d2" aria-label="البرامج">
+        <div class="ring"></div><div class="ring r2"></div><div class="ring r3"></div>
+        <div class="core"><svg viewBox="0 0 64 64"><use href="#mono"/></svg></div>
+        <div class="spin">
+          <div class="sat" style="--x:0%;--y:-50%;--c:#c9a24a"><a href="https://smarthub.osama-badry.com/" aria-label="SmartHub ERP"><img src="img/i-smarthub.webp" alt="SmartHub ERP" width="128" height="128"></a><span class="tip">SmartHub ERP</span></div>
+          <div class="sat" style="--x:47.6%;--y:-15.5%;--c:#e0262d"><a href="https://gym.osama-badry.com/" aria-label="Smart GYM"><img src="img/i-gym.webp" alt="Smart GYM" width="128" height="128"></a><span class="tip">Smart GYM</span></div>
+          <div class="sat" style="--x:29.4%;--y:40.5%;--c:#3aa0ff"><a href="https://studio.osama-badry.com/" aria-label="Smart Studio"><img src="img/i-studio.webp" alt="Smart Studio" width="128" height="128"></a><span class="tip">Smart Studio</span></div>
+          <div class="sat" style="--x:-29.4%;--y:40.5%;--c:#c0283f"><a href="https://pos.osama-badry.com/" aria-label="مركز أهلاً POS"><img src="img/i-markaz.webp" alt="مركز أهلاً POS" width="128" height="128"></a><span class="tip">مركز أهلاً POS</span></div>
+          <div class="sat" style="--x:-47.6%;--y:-15.5%;--c:#2fae6a"><a href="https://smart.osama-badry.com/" aria-label="Smart Academy"><img src="img/i-academy.webp" alt="Smart Academy" width="128" height="128"></a><span class="tip">Smart Academy</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>كاشير ومخازن</span><span>فروع وورديات</span><span>جرد جماعي</span><span>إدارة الصالات الرياضية</span><span>ستوديوهات التصوير</span><span>محافظ وتحويلات كاش</span><span>صيانة الموبايلات</span><span>أكاديميات كرة القدم</span><span>كل الطابعات</span><span>دفع أونلاين آمن</span>
+      <span>كاشير ومخازن</span><span>فروع وورديات</span><span>جرد جماعي</span><span>إدارة الصالات الرياضية</span><span>ستوديوهات التصوير</span><span>محافظ وتحويلات كاش</span><span>صيانة الموبايلات</span><span>أكاديميات كرة القدم</span><span>كل الطابعات</span><span>دفع أونلاين آمن</span>
+    </div>
+  </div>
+
+  <!-- APPS -->
+  <section id="apps">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="kicker">البرامج</span>
+        <h2>أنظمة شغّالة، جاهزة لنشاطك من النهارده</h2>
+        <p>اضغط على أي برنامج يفتح لك موقعه، وتقدر تجرّبه من المتصفح أو تنزّله على الكمبيوتر والموبايل.</p>
+      </div>
+
+      <div class="apps">
+        <!-- SmartHub -->
+        <article class="app wide rv" style="--c:#d9ab4f">
+          <div class="app-in">
+            <div class="app-body">
+              <span class="badge-star">★ المنظومة الأشمل</span>
+              <div class="app-top">
+                <div class="app-ic"><img src="img/i-smarthub.webp" alt="" width="84" height="84" loading="lazy"></div>
+                <div class="app-nm"><h3>SmartHub ERP</h3><span>سمارت هَب • الكاشير وإدارة المحلات والفروع</span></div>
+              </div>
+              <p>منظومة متكاملة للكاشير والمخازن والفروع، جاهزة لـ 33 نشاطاً تجارياً بقاعدة أصناف كاملة لكل نشاط، من الموبايلات والسوبر ماركت للصيدليات والمطاعم وقطع الغيار.</p>
+              <div class="chips"><span>كاشير سريع بالباركود</span><span>ورديات وأدراج</span><span>جرد جماعي</span><span>فروع ومخازن</span><span>كل الطابعات</span></div>
+              <div class="app-meta">
+                <div class="plat"><i><svg><use href="#i-web"/></svg>ويب</i><i><svg><use href="#i-win"/></svg>ويندوز</i><i><svg><use href="#i-and"/></svg>أندرويد</i></div>
+                <span class="open">افتح البرنامج <svg><use href="#i-arrow"/></svg></span>
+              </div>
+            </div>
+            <div class="shot"><div class="bar"><i></i><i></i><i></i><em>smarthub.osama-badry.com</em></div><img src="img/p-smarthub.webp" alt="SmartHub ERP" width="1200" height="678" loading="lazy"></div>
+          </div>
+          <a class="cover" href="https://smarthub.osama-badry.com/" aria-label="افتح SmartHub ERP"></a>
+        </article>
+
+        <!-- GYM -->
+        <article class="app rv" style="--c:#e0262d">
+          <div class="app-in">
+            <div class="app-body">
+              <div class="app-top">
+                <div class="app-ic"><img src="img/i-gym.webp" alt="" width="68" height="68" loading="lazy"></div>
+                <div class="app-nm"><h3>Smart GYM</h3><span>إدارة الصالات الرياضية</span></div>
+                <span class="app-tag">gym.osama-badry.com</span>
+              </div>
+              <p>الأعضاء والاشتراكات، حضور بكود QR بيتغيّر كل 20 ثانية ومربوط بموبايل المتدرب، متجر المكملات، المدربين والتقارير.</p>
+              <div class="chips"><span>حضور ذكي ضد التلاعب</span><span>متجر المكملات</span><span>تطبيق المتدرب</span></div>
+              <div class="app-meta">
+                <div class="plat"><i><svg><use href="#i-web"/></svg>ويب</i><i><svg><use href="#i-win"/></svg>ويندوز</i><i><svg><use href="#i-and"/></svg>أندرويد</i></div>
+                <span class="open">افتح البرنامج <svg><use href="#i-arrow"/></svg></span>
+              </div>
+            </div>
+            <div class="shot"><div class="bar"><i></i><i></i><i></i><em>gym.osama-badry.com</em></div><img src="img/p-gym.webp" alt="Smart GYM" width="1200" height="678" loading="lazy"></div>
+          </div>
+          <a class="cover" href="https://gym.osama-badry.com/" aria-label="افتح Smart GYM"></a>
+        </article>
+
+        <!-- Studio -->
+        <article class="app rv d1" style="--c:#3aa0ff">
+          <div class="app-in">
+            <div class="app-body">
+              <div class="app-top">
+                <div class="app-ic"><img src="img/i-studio.webp" alt="" width="68" height="68" loading="lazy"></div>
+                <div class="app-nm"><h3>Smart Studio</h3><span>إدارة ستوديوهات التصوير</span></div>
+                <span class="app-tag">studio.osama-badry.com</span>
+              </div>
+              <p>الحجوزات والتقويم، مسار العمل خطوة بخطوة، معرض اختيار الصور للعميل، المعدات والعهدة، والحسابات وأرباح الشركاء.</p>
+              <div class="chips"><span>الحجوزات والتقويم</span><span>معرض اختيار العميل</span><span>المعدات والعهدة</span></div>
+              <div class="app-meta">
+                <div class="plat"><i><svg><use href="#i-web"/></svg>ويب</i></div>
+                <span class="open">افتح البرنامج <svg><use href="#i-arrow"/></svg></span>
+              </div>
+            </div>
+            <div class="shot"><div class="bar"><i></i><i></i><i></i><em>studio.osama-badry.com</em></div><img src="img/p-studio.webp" alt="Smart Studio" width="1200" height="678" loading="lazy"></div>
+          </div>
+          <a class="cover" href="https://studio.osama-badry.com/" aria-label="افتح Smart Studio"></a>
+        </article>
+
+        <!-- Markaz -->
+        <article class="app rv" style="--c:#d2344d">
+          <div class="app-in">
+            <div class="app-body">
+              <div class="app-top">
+                <div class="app-ic"><img src="img/i-markaz.webp" alt="" width="68" height="68" loading="lazy"></div>
+                <div class="app-nm"><h3>مركز أهلاً POS</h3><span>المبيعات والكاش للمحلات</span></div>
+                <span class="app-tag">pos.osama-badry.com</span>
+              </div>
+              <p>برنامج محلات الموبايلات والإكسسوارات وكاميرات المراقبة وخدمات الكاش: مبيعات ومخزون، محافظ وتحويلات، ماكينات الدفع والصيانة.</p>
+              <div class="chips"><span>محافظ وتحويلات كاش</span><span>ماكينات الدفع</span><span>قسم الصيانة</span></div>
+              <div class="app-meta">
+                <div class="plat"><i><svg><use href="#i-web"/></svg>ويب</i><i><svg><use href="#i-win"/></svg>ويندوز</i><i><svg><use href="#i-and"/></svg>أندرويد</i></div>
+                <span class="open">افتح البرنامج <svg><use href="#i-arrow"/></svg></span>
+              </div>
+            </div>
+            <div class="shot"><div class="bar"><i></i><i></i><i></i><em>pos.osama-badry.com</em></div><img src="img/p-markaz.webp" alt="مركز أهلاً POS" width="1200" height="678" loading="lazy"></div>
+          </div>
+          <a class="cover" href="https://pos.osama-badry.com/" aria-label="افتح مركز أهلاً POS"></a>
+        </article>
+
+        <!-- Academy -->
+        <article class="app rv d1" style="--c:#2fae6a">
+          <div class="app-in">
+            <div class="app-body">
+              <div class="app-top">
+                <div class="app-ic"><img src="img/i-academy.webp" alt="" width="68" height="68" loading="lazy"></div>
+                <div class="app-nm"><h3>Smart Academy</h3><span>الأكاديمية الذكية • أكاديميات كرة القدم</span></div>
+                <span class="app-tag">smart.osama-badry.com</span>
+              </div>
+              <p>إدارة اللاعبين والحضور والاشتراكات والمدفوعات في مكان واحد، مع بوابة لولي الأمر ومزامنة سحابية بين كل الأجهزة.</p>
+              <div class="chips"><span>الحضور والغياب</span><span>بوابة ولي الأمر</span><span>مزامنة سحابية</span></div>
+              <div class="app-meta">
+                <div class="plat"><i><svg><use href="#i-web"/></svg>ويب</i></div>
+                <span class="open">افتح البرنامج <svg><use href="#i-arrow"/></svg></span>
+              </div>
+            </div>
+            <div class="shot"><div class="bar"><i></i><i></i><i></i><em>smart.osama-badry.com</em></div><img src="img/p-academy.webp" alt="Smart Academy" width="1200" height="678" loading="lazy"></div>
+          </div>
+          <a class="cover" href="https://smart.osama-badry.com/" aria-label="افتح Smart Academy"></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="kicker">ليه أنظمتي</span>
+        <h2>نفس المعايير في كل برنامج</h2>
+        <p>كل نظام بيتبني على نفس الأساس، عشان يشتغل في محلك أو شركتك من غير وجع دماغ.</p>
+      </div>
+      <div class="vals">
+        <div class="val rv"><span class="n">01</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h13"/></svg></div><h3>عربي بالكامل</h3><p>واجهة من اليمين للشمال، مصممة للمستخدم المصري من أول شاشة لآخر فاتورة.</p></div>
+        <div class="val rv d1"><span class="n">02</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/><path d="M3 3l18 18"/></svg></div><h3>يشتغل من غير إنترنت</h3><p>الشغل مابيقفش لو النت فصل، وكل حاجة بتتزامن لوحدها أول ما الاتصال يرجع.</p></div>
+        <div class="val rv d2"><span class="n">03</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="14" height="10" rx="2"/><rect x="16" y="8" width="6" height="12" rx="1.5"/><path d="M6 18h6"/></svg></div><h3>على كل الأجهزة</h3><p>ويب من أي متصفح، وبرنامج ويندوز، وتطبيق أندرويد، بنفس الحساب ونفس البيانات.</p></div>
+        <div class="val rv"><span class="n">04</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 8V3h10v5"/><rect x="3" y="8" width="18" height="9" rx="2"/><path d="M7 14h10v7H7z"/></svg></div><h3>كل الطابعات</h3><p>حرارية 58 و80 مم، A4 وA5، وطابعات الباركود والملصقات، بتصميمات فواتير احترافية.</p></div>
+        <div class="val rv d1"><span class="n">05</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>دفع وبيانات آمنة</h3><p>صلاحية لكل موظف، وعدد أجهزة محدد لكل منشأة، ودفع أونلاين عبر بوابة معتمدة.</p></div>
+        <div class="val rv d2"><span class="n">06</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></div><h3>تحديثات ودعم مستمر</h3><p>التحديثات بتوصل جوه البرنامج لوحدها، والدعم الفني على الواتساب مباشرة.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANNER -->
+  <section style="padding-top:20px">
+    <div class="wrap">
+      <div class="banner rv">
+        <h2>نشاطك محتاج نظام <span class="shine">مفصّل على مقاسه؟</span></h2>
+        <p>قولّي نشاطك وطريقة شغلك، وأجهّزلك النظام المناسب بأصنافك وفروعك وصلاحيات موظفينك.</p>
+        <div class="cta">
+          <a class="btn btn-gold" href="https://wa.me/201145060007" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> ابدأ المحادثة</a>
+          <a class="btn btn-ghost" href="tel:+201145060007">اتصل 01145060007</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="kicker">تواصل</span>
+        <h2>خلّينا نتكلم</h2>
+        <p>للاستفسار أو التفعيل أو طلب نظام جديد.</p>
+      </div>
+      <div class="contacts">
+        <a class="ct wa rv" href="https://wa.me/201145060007" target="_blank" rel="noopener"><span class="ico"><svg><use href="#i-wa"/></svg></span><small>واتساب</small><b>01145060007</b></a>
+        <a class="ct rv d1" href="tel:+201145060007"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span><small>اتصال</small><b>01145060007</b></a>
+        <a class="ct rv d2" href="mailto:support@osama-badry.com"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><small>البريد الإلكتروني</small><b>support@osama-badry.com</b></a>
+        <div class="ct rv d3"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><small>العنوان</small><b class="ar">الخارجة، الوادي الجديد، مصر</b></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="#top"><svg><use href="#mono"/></svg><span><b>م/ أسامه حسن بدري</b><small>مصمم ومطور أنظمة إدارة الأعمال</small></span></a>
+      <nav aria-label="البرامج">
+        <a href="https://smarthub.osama-badry.com/">SmartHub ERP</a>
+        <a href="https://gym.osama-badry.com/">Smart GYM</a>
+        <a href="https://studio.osama-badry.com/">Smart Studio</a>
+        <a href="https://pos.osama-badry.com/">مركز أهلاً POS</a>
+        <a href="https://smart.osama-badry.com/">Smart Academy</a>
+      </nav>
+    </div>
+    <div class="sig">جميع الحقوق محفوظة للمصمم والمطور - م/ أسامه حسن بدري - <a href="https://wa.me/201145060007" target="_blank" rel="noopener">01145060007</a></div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/201145060007" target="_blank" rel="noopener" aria-label="واتساب"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+(()=>{
+  const nav=document.getElementById('nav');
+  const onScroll=()=>nav.classList.toggle('scrolled',scrollY>20);
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // reveal
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+  // counters
+  const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
+    const el=e.target,t=+el.dataset.count,plus=el.hasAttribute('data-plus');let s=null;
+    const step=ts=>{s??=ts;const p=Math.min((ts-s)/1400,1),v=Math.round(t*(1-Math.pow(1-p,3)));el.textContent=v+(plus&&p===1?'+':'');if(p<1)requestAnimationFrame(step)};
+    requestAnimationFrame(step)}),{threshold:.6});
+  document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+
+  // rotating words
+  const words=['المحلات والفروع','الصالات الرياضية','ستوديوهات التصوير','محلات الموبايلات والكاش','أكاديميات كرة القدم'];
+  const rot=document.getElementById('rot');let wi=0,ci=words[0].length,del=true;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce){const tick=()=>{const w=words[wi];
+    if(del){ci--;if(ci<=0){del=false;wi=(wi+1)%words.length}}
+    else{ci++;if(ci>=words[wi].length){del=true;rot.textContent=words[wi];return setTimeout(tick,2200)}}
+    rot.textContent=words[wi].slice(0,Math.max(ci,0))||'\u200f';setTimeout(tick,del?40:70)};
+    setTimeout(tick,2400)}
+
+  // pointer effects (desktop only)
+  if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!reduce){
+    const root=document.documentElement;
+    addEventListener('pointermove',e=>{root.style.setProperty('--mx',e.clientX+'px');root.style.setProperty('--my',e.clientY+'px')},{passive:true});
+    document.querySelectorAll('.app').forEach(card=>{
+      card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+        card.querySelector('.app-in').style.setProperty('--px',x*100+'%');card.querySelector('.app-in').style.setProperty('--py',y*100+'%');
+        card.style.transform=`translateY(-6px) perspective(1200px) rotateX(${(.5-y)*4}deg) rotateY(${(x-.5)*5}deg)`});
+      card.addEventListener('pointerleave',()=>{card.style.transform=''});
+    });
+  }
+})();
+</script>
+</body>
+</html>
