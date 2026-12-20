@@ -94,11 +94,13 @@ img{display:block;max-width:100%}
 .ring{position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(232,196,106,.22)}
 .ring.r2{inset:16%;border-style:solid;border-color:rgba(255,255,255,.06)}
 .ring.r3{inset:32%;border-color:rgba(232,196,106,.12)}
-.core{position:absolute;inset:27%;border-radius:50%;display:grid;place-items:center}
-.core .me{position:absolute;inset:17%;width:66%;height:66%;border-radius:50%;object-fit:cover;border:3px solid transparent;background:linear-gradient(#0b0b10,#0b0b10) padding-box,linear-gradient(135deg,#fff1c4,#e8c46a 45%,#8a5d17) border-box;box-shadow:0 0 0 6px rgba(232,196,106,.08),0 18px 50px rgba(0,0,0,.55),0 0 60px rgba(232,196,106,.22)}
+.core{position:absolute;inset:23%;border-radius:50%;display:grid;place-items:center}
+.core .me{position:absolute;inset:19%;width:62%;height:62%;border-radius:50%;object-fit:cover;border:3px solid transparent;background:linear-gradient(#0b0b10,#0b0b10) padding-box,linear-gradient(135deg,#fff1c4,#e8c46a 45%,#8a5d17) border-box;box-shadow:0 0 0 6px rgba(232,196,106,.08),0 18px 50px rgba(0,0,0,.55),0 0 60px rgba(232,196,106,.22)}
 .core .disc{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(20,17,12,.95) 55%,rgba(11,11,16,.9) 70%);border:1px solid rgba(232,196,106,.35);box-shadow:inset 0 0 40px rgba(232,196,106,.1)}
-.core .txt{position:absolute;inset:0;width:100%;height:100%;animation:spin 40s linear infinite}
-.core .txt text{font-family:"Cairo",sans-serif;font-weight:800;font-size:15.2px;fill:#e8c46a;fill:url(#tg);letter-spacing:.2px}
+.core .txt{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.core .txt text{font-family:"Cairo",sans-serif;fill:#e8c46a;fill:url(#tg)}
+.core .txt .nm{font-weight:900;font-size:17px;letter-spacing:.3px}
+.core .txt .sub{font-weight:700;font-size:11.5px;letter-spacing:.2px;opacity:.9}
 .core::after{content:"";position:absolute;inset:-12px;border-radius:50%;border:1px solid rgba(232,196,106,.22);animation:pulse 3.2s ease-out infinite}
 @keyframes pulse{0%{transform:scale(.92);opacity:1}100%{transform:scale(1.25);opacity:0}}
 .spin{position:absolute;inset:0;animation:spin 48s linear infinite}
@@ -368,7 +370,7 @@ section#why,section#contact{content-visibility:auto;contain-intrinsic-size:auto 
         <div class="ring"></div><div class="ring r2"></div><div class="ring r3"></div>
         <div class="core">
           <div class="disc"></div>
-          <svg class="txt" viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c4"/><stop offset=".5" stop-color="#e8c46a"/><stop offset="1" stop-color="#b8892f"/></linearGradient><path id="cp" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text><textPath href="#cp" startOffset="0">م/ أسامة حسن بدري ✦ مصمم ومطور أنظمة الأعمال ✦ م/ أسامة حسن بدري ✦ مصمم ومطور أنظمة الأعمال ✦</textPath></text></svg>
+          <svg class="txt" viewBox="0 0 200 200" aria-hidden="true" style="direction:ltr"><defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c4"/><stop offset=".5" stop-color="#e8c46a"/><stop offset="1" stop-color="#b8892f"/></linearGradient><path id="arcT" d="M24,100 A76,76 0 0,1 176,100"/><path id="arcB" d="M12,100 A88,88 0 0,0 188,100"/></defs><text class="nm"><textPath href="#arcT" startOffset="50%" text-anchor="middle">م/ أسامة حسن بدري</textPath></text><text class="sub"><textPath href="#arcB" startOffset="50%" text-anchor="middle">مصمم ومطور أنظمة إدارة الأعمال</textPath></text><circle cx="14" cy="100" r="2.6" fill="url(#tg)"/><circle cx="186" cy="100" r="2.6" fill="url(#tg)"/></svg>
           <img class="me" src="img/me.webp" alt="م/ أسامة حسن بدري" width="360" height="360" fetchpriority="high">
         </div>
         <div class="spin">
